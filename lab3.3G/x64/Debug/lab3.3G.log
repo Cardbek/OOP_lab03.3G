@@ -1,0 +1,12 @@
+﻿  DigitString.cpp
+D:\Coding\OOP\lab3.3G\lab3.3G\DigitString.cpp(76,22): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Coding\OOP\lab3.3G\lab3.3G\DigitString.cpp(76,48): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Coding\OOP\lab3.3G\lab3.3G\DigitString.cpp(90,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Coding\OOP\lab3.3G\lab3.3G\DigitString.cpp(90,49): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Coding\OOP\lab3.3G\lab3.3G\DigitString.cpp(105,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Coding\OOP\lab3.3G\lab3.3G\DigitString.cpp(105,33): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Fraction.cpp
+  Object.cpp
+  Source.cpp
+  Generating Code...
+  lab3.3G.vcxproj -> D:\Coding\OOP\lab3.3G\x64\Debug\lab3.3G.exe
